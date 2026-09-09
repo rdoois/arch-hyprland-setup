@@ -21,3 +21,4 @@ git config --global init.defaultBranch main
 git config --global user.name "Renato Oliveira"
 git config --global user.email "renato.dev.oliveira@gmail.com"
 
+echo "legacy_version_file = yes" > ~/.asdfrc
