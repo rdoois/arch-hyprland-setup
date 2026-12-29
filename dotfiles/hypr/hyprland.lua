@@ -216,7 +216,7 @@ hl.config({
 		kb_layout = "us",
 		kb_variant = "intl",
 		kb_model = "",
-		kb_options = "",
+		kb_options = "compose:menu",
 		kb_rules = "",
 
 		follow_mouse = 1,
